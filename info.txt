@@ -1,0 +1,8 @@
+SAS token:
+sp=r&st=2026-03-03T18:10:40Z&se=2026-06-04T01:25:40Z&spr=https&sv=2024-11-04&sr=c&sig=2BfRUJs6SKe21Bl9wUfSFhaD1RRMSZ%2FsJYTn6qcewQY%3D
+
+SAS url:
+https://blobstoragerajib1.blob.core.windows.net/snowflake?sp=r&st=2026-03-03T18:10:40Z&se=2026-06-04T01:25:40Z&spr=https&sv=2024-11-04&sr=c&sig=2BfRUJs6SKe21Bl9wUfSFhaD1RRMSZ%2FsJYTn6qcewQY%3D
+
+Customer csv file url:
+https://blobstoragerajib1.blob.core.windows.net/snowflake/customers.csv
