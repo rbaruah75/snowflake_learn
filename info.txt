@@ -6,3 +6,6 @@ https://blobstoragerajib1.blob.core.windows.net/snowflake?sp=r&st=2026-03-03T18:
 
 Customer csv file url:
 https://blobstoragerajib1.blob.core.windows.net/snowflake/customers.csv
+
+browser ready:
+https://blobstoragerajib1.blob.core.windows.net/snowflake?restype=container&comp=list&sp=rl&st=2026-03-03T18:30:19Z&se=2026-05-04T01:45:19Z&spr=https&sv=2024-11-04&sr=c&sig=u2cL%2FOtJ1OiGCFbxRY2JqxLNwozO%2B2bheRj%2BVQ5erQA%3D

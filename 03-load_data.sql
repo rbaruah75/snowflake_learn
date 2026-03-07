@@ -13,3 +13,5 @@ COPY INTO Flight_Details
  
  
  SELECT * FROM Flight_Details;
+
+ 
